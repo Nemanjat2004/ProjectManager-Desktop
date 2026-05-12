@@ -1,0 +1,9 @@
+﻿<Window x:Class="ProjektiDesktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Test Konekcije" Height="300" Width="400">
+    <StackPanel Margin="20">
+        <Button Name="DugmeTest" Content="Poveži se sa Laravelom" Height="40" FontSize="16" Click="DugmeTest_Click"/>
+        <TextBlock Name="TekstRezultat" Text="Ovde će se pojaviti odgovor..." Margin="0,20,0,0" FontSize="16" TextWrapping="Wrap"/>
+    </StackPanel>
+</Window>
