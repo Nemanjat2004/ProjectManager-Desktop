@@ -1,0 +1,23 @@
+﻿<Window x:Class="ProjektiDesktop.DashboardWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Kontrolna Tabla" Height="700" Width="1000" WindowStartupLocation="CenterScreen"
+        Closing="Window_Closing">
+
+    <Grid Background="#F5F6FA">
+        <!-- Dugme za Odjavu u gornjem desnom uglu -->
+        <Button x:Name="DugmeOdjava" Content="Odjavi se" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="20" Padding="15,8" Background="#E84118" Foreground="White" FontWeight="Bold" BorderThickness="0" Cursor="Hand" Click="DugmeOdjava_Click">
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="5"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+
+        <!-- Centralni tekst -->
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock x:Name="TekstDobrodoslice" Text="Učitavanje..." FontSize="36" FontWeight="Bold" Foreground="#2F3640" TextAlignment="Center"/>
+            <TextBlock Text="Ovo je glavni deo aplikacije gde će biti projekti." FontSize="18" Foreground="#718093" TextAlignment="Center" Margin="0,15,0,0"/>
+        </StackPanel>
+    </Grid>
+</Window>
