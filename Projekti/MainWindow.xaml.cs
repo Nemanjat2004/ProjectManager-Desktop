@@ -67,8 +67,7 @@ namespace ProjektiDesktop
                         klijent.DefaultRequestHeaders.Authorization = new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", dobijeniToken);
 
                         // 3. Otvaramo novi prozor (Dashboard)
-                        DashboardWindow dashboard = new DashboardWindow();
-                        dashboard.TekstDobrodoslice.Text = "Dobrodošli, " + imeKorisnika + "!";
+                        DashboardWindow dashboard = new DashboardWindow(dobijeniToken, imeKorisnika);
                         dashboard.Show();
 
                         // 4. Gasimo ovaj prozor za logovanje
